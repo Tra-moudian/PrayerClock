@@ -25,6 +25,7 @@ window.PRAYERCLOCK_CITIES = [
   {name:"Dijon",lat:47.322,lon:5.0415,tz:"Europe/Paris"},
   {name:"Dunkerque",lat:51.0344,lon:2.3768,tz:"Europe/Paris"},
   {name:"Evere — Chaussée de Louvain 1028",lat:50.8603896,lon:4.4207985,tz:"Europe/Brussels"},
+  {name:"Fukuoka (Japon)",lat:33.5900,lon:130.4017,tz:"Asia/Tokyo"},
   {name:"Grenoble",lat:45.1885,lon:5.7245,tz:"Europe/Paris"},
   {name:"La Rochelle",lat:46.1603,lon:-1.1511,tz:"Europe/Paris"},
   {name:"Le Havre",lat:49.4944,lon:0.1079,tz:"Europe/Paris"},
